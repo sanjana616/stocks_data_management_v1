@@ -1,6 +1,6 @@
 # 📈 Mid Cap Data Snapshot
 
-Last updated: 2026-12-17 16:08:29 IST
+Last updated: 2026-12-17 22:24:49 IST
 
 ## ALKEM.NS
 
