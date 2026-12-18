@@ -1,6 +1,6 @@
 # 📈 High Cap Data Snapshot
 
-Last updated: 2026-12-18 15:45:47 IST
+Last updated: 2026-12-18 21:55:48 IST
 
 ## RELIANCE.NS
 
