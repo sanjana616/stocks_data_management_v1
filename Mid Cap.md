@@ -1,6 +1,6 @@
 # 📈 Mid Cap Data Snapshot
 
-Last updated: 2026-12-18 15:36:41 IST
+Last updated: 2026-12-18 21:41:48 IST
 
 ## ALKEM.NS
 
@@ -30,8 +30,8 @@ Last updated: 2026-12-18 15:36:41 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>952.2000122070312</td><td>47190</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>952.0999755859375</td><td>52645</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>952.2000122070312</td><td>77052</td></tr>
 </table>
 
 ## AUROPHARMA.NS
@@ -46,16 +46,16 @@ Last updated: 2026-12-18 15:36:41 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1906.0</td><td>5879</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>1909.0</td><td>10333</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>1907.0</td><td>2521</td></tr>
 </table>
 
 ## BHEL.NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>456.79998779296875</td><td>38140</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>456.8999938964844</td><td>56525</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>456.75</td><td>43342</td></tr>
 </table>
 
 ## BSE.NS
@@ -70,16 +70,16 @@ Last updated: 2026-12-18 15:36:41 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>2293.5</td><td>12007</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>2292.60009765625</td><td>6582</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>2292.39990234375</td><td>7630</td></tr>
 </table>
 
 ## COLPAL.NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1705.0</td><td>1396</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>1708.5999755859375</td><td>2441</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>1707.5999755859375</td><td>1222</td></tr>
 </table>
 
 ## DABUR.NS
@@ -94,8 +94,8 @@ Last updated: 2026-12-18 15:36:41 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>12729.0</td><td>2108</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>12746.0</td><td>1502</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>12738.0</td><td>1291</td></tr>
 </table>
 
 ## FEDERALBNK.NS
@@ -110,16 +110,16 @@ Last updated: 2026-12-18 15:36:41 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>907.0</td><td>10716</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>907.4000244140625</td><td>21040</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>907.0999755859375</td><td>10255</td></tr>
 </table>
 
 ## GMRAIRPORT.NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>92.4000015258789</td><td>45725</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>92.29000091552734</td><td>801410</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>92.20999908447266</td><td>239667</td></tr>
 </table>
 
 ## GODREJPROP.NS
@@ -134,8 +134,8 @@ Last updated: 2026-12-18 15:36:41 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1077.199951171875</td><td>1756</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>1076.300048828125</td><td>1432</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>1076.5999755859375</td><td>5231</td></tr>
 </table>
 
 ## HEROMOTOCO.NS
@@ -158,7 +158,7 @@ Last updated: 2026-12-18 15:36:41 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1642.5</td><td>160048</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>1646.4000244140625</td><td>29997</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>1645.4000244140625</td><td>30157</td></tr>
 </table>
 
