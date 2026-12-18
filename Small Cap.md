@@ -1,21 +1,21 @@
 # 📈 Low Cap Data Snapshot
 
-Last updated: 2026-12-18 15:43:00 IST
+Last updated: 2026-12-18 21:44:28 IST
 
 ## LALPATHLAB.NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1985.9000244140625</td><td>329</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>1994.0</td><td>3356</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>1990.0999755859375</td><td>3321</td></tr>
 </table>
 
 ## PIRAMALFIN.NS
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>1837.699951171875</td><td>1045</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>1830.0999755859375</td><td>12958</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>1831.0</td><td>10460</td></tr>
 </table>
 
 ## NBCC.NS
@@ -38,8 +38,8 @@ Last updated: 2026-12-18 15:43:00 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>23045.0</td><td>25</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>23050.0</td><td>124</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>23060.0</td><td>88</td></tr>
 </table>
 
 ## KAYNES.NS
@@ -62,8 +62,8 @@ Last updated: 2026-12-18 15:43:00 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>571.3499755859375</td><td>3840</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>573.7999877929688</td><td>12055</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>572.9000244140625</td><td>24104</td></tr>
 </table>
 
 ## GLAND.NS
@@ -126,8 +126,8 @@ Last updated: 2026-12-18 15:43:00 IST
 
 <table>
   <tr><th>Datetime</th><th>Close</th><th>Volume</th></tr>
+  <tr><td>2026-12-18 15:29:00</td><td>880.0</td><td>27483</td></tr>
   <tr><td>2026-12-18 15:28:00</td><td>893.4000244140625</td><td>202001</td></tr>
-  <tr><td>2026-12-18 15:27:00</td><td>885.25</td><td>121017</td></tr>
 </table>
 
 ## COHANCE.NS
