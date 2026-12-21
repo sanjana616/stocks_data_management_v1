@@ -57202,3 +57202,45 @@
 2026-12-21 11:23:26,611 - INFO - [ONGC.NS] Inserted 375 rows (duplicates ignored)
 2026-12-21 11:23:26,611 - INFO - Inserted 375 rows for ONGC.NS
 2026-12-21 11:23:26,617 - INFO - Cycle complete. README updated.
+2026-12-21 11:24:31,012 - INFO - Starting data fetch cycle...
+2026-12-21 11:24:31,425 - INFO - [LALPATHLAB.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:31,425 - INFO - Inserted 375 rows for LALPATHLAB.NS
+2026-12-21 11:24:31,595 - INFO - [PIRAMALFIN.NS] Inserted 370 rows (duplicates ignored)
+2026-12-21 11:24:31,595 - INFO - Inserted 370 rows for PIRAMALFIN.NS
+2026-12-21 11:24:31,762 - INFO - [NBCC.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:31,762 - INFO - Inserted 375 rows for NBCC.NS
+2026-12-21 11:24:31,932 - INFO - [PNBHOUSING.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:31,932 - INFO - Inserted 375 rows for PNBHOUSING.NS
+2026-12-21 11:24:32,113 - INFO - [NEULANDLAB.NS] Inserted 307 rows (duplicates ignored)
+2026-12-21 11:24:32,113 - INFO - Inserted 307 rows for NEULANDLAB.NS
+2026-12-21 11:24:32,282 - INFO - [KAYNES.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:32,283 - INFO - Inserted 375 rows for KAYNES.NS
+2026-12-21 11:24:32,441 - INFO - [SAILIFE.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:32,441 - INFO - Inserted 375 rows for SAILIFE.NS
+2026-12-21 11:24:32,621 - INFO - [HSCL.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:32,621 - INFO - Inserted 375 rows for HSCL.NS
+2026-12-21 11:24:32,831 - INFO - [GLAND.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:32,831 - INFO - Inserted 375 rows for GLAND.NS
+2026-12-21 11:24:33,010 - INFO - [NATCOPHARM.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:33,011 - INFO - Inserted 375 rows for NATCOPHARM.NS
+2026-12-21 11:24:33,198 - INFO - [CHOLAHLDNG.NS] Inserted 340 rows (duplicates ignored)
+2026-12-21 11:24:33,198 - INFO - Inserted 340 rows for CHOLAHLDNG.NS
+2026-12-21 11:24:33,386 - INFO - [AFFLE.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:33,386 - INFO - Inserted 375 rows for AFFLE.NS
+2026-12-21 11:24:33,619 - INFO - [POONAWALLA.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:33,619 - INFO - Inserted 375 rows for POONAWALLA.NS
+2026-12-21 11:24:33,789 - INFO - [ANGELONE.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:33,789 - INFO - Inserted 375 rows for ANGELONE.NS
+2026-12-21 11:24:33,960 - INFO - [CROMPTON.NS] Inserted 374 rows (duplicates ignored)
+2026-12-21 11:24:33,960 - INFO - Inserted 374 rows for CROMPTON.NS
+2026-12-21 11:24:34,128 - INFO - [ASTERDM.NS] Inserted 375 rows (duplicates ignored)
+2026-12-21 11:24:34,128 - INFO - Inserted 375 rows for ASTERDM.NS
+2026-12-21 11:24:34,284 - INFO - [COHANCE.NS] Inserted 374 rows (duplicates ignored)
+2026-12-21 11:24:34,284 - INFO - Inserted 374 rows for COHANCE.NS
+2026-12-21 11:24:34,471 - INFO - [TATATECH.NS] Inserted 374 rows (duplicates ignored)
+2026-12-21 11:24:34,471 - INFO - Inserted 374 rows for TATATECH.NS
+2026-12-21 11:24:34,681 - INFO - [SONACOMS.NS] Inserted 374 rows (duplicates ignored)
+2026-12-21 11:24:34,681 - INFO - Inserted 374 rows for SONACOMS.NS
+2026-12-21 11:24:34,842 - INFO - [AMBER.NS] Inserted 370 rows (duplicates ignored)
+2026-12-21 11:24:34,842 - INFO - Inserted 370 rows for AMBER.NS
+2026-12-21 11:24:34,856 - INFO - Cycle complete. README updated.
