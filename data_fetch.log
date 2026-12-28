@@ -57874,3 +57874,45 @@
 2026-12-25 11:17:14,369 - INFO - [ONGC.NS] Inserted 375 rows (duplicates ignored)
 2026-12-25 11:17:14,369 - INFO - Inserted 375 rows for ONGC.NS
 2026-12-25 11:17:14,377 - INFO - Cycle complete. README updated.
+2026-12-28 12:34:21,602 - INFO - Starting data fetch cycle...
+2026-12-28 12:34:21,995 - INFO - [ALKEM.NS] Inserted 313 rows (duplicates ignored)
+2026-12-28 12:34:21,996 - INFO - Inserted 313 rows for ALKEM.NS
+2026-12-28 12:34:22,193 - INFO - [APLAPOLLO.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:22,193 - INFO - Inserted 375 rows for APLAPOLLO.NS
+2026-12-28 12:34:22,400 - INFO - [ASHOKLEY.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:22,400 - INFO - Inserted 375 rows for ASHOKLEY.NS
+2026-12-28 12:34:22,578 - INFO - [AUBANK.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:22,578 - INFO - Inserted 375 rows for AUBANK.NS
+2026-12-28 12:34:22,774 - INFO - [AUROPHARMA.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:22,774 - INFO - Inserted 375 rows for AUROPHARMA.NS
+2026-12-28 12:34:22,970 - INFO - [BHARATFORG.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:22,970 - INFO - Inserted 375 rows for BHARATFORG.NS
+2026-12-28 12:34:23,167 - INFO - [BHEL.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:23,167 - INFO - Inserted 375 rows for BHEL.NS
+2026-12-28 12:34:23,346 - INFO - [BSE.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:23,346 - INFO - Inserted 375 rows for BSE.NS
+2026-12-28 12:34:23,573 - INFO - [COFORGE.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:23,573 - INFO - Inserted 375 rows for COFORGE.NS
+2026-12-28 12:34:23,748 - INFO - [COLPAL.NS] Inserted 369 rows (duplicates ignored)
+2026-12-28 12:34:23,748 - INFO - Inserted 369 rows for COLPAL.NS
+2026-12-28 12:34:23,937 - INFO - [DABUR.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:23,937 - INFO - Inserted 375 rows for DABUR.NS
+2026-12-28 12:34:24,164 - INFO - [DIXON.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:24,164 - INFO - Inserted 375 rows for DIXON.NS
+2026-12-28 12:34:24,334 - INFO - [FEDERALBNK.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:24,334 - INFO - Inserted 375 rows for FEDERALBNK.NS
+2026-12-28 12:34:24,519 - INFO - [FORTIS.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:24,519 - INFO - Inserted 375 rows for FORTIS.NS
+2026-12-28 12:34:24,684 - INFO - [GMRAIRPORT.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:24,685 - INFO - Inserted 375 rows for GMRAIRPORT.NS
+2026-12-28 12:34:24,872 - INFO - [GODREJPROP.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:24,872 - INFO - Inserted 375 rows for GODREJPROP.NS
+2026-12-28 12:34:25,143 - INFO - [HAVELLS.NS] Inserted 373 rows (duplicates ignored)
+2026-12-28 12:34:25,143 - INFO - Inserted 373 rows for HAVELLS.NS
+2026-12-28 12:34:25,399 - INFO - [HEROMOTOCO.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:25,399 - INFO - Inserted 375 rows for HEROMOTOCO.NS
+2026-12-28 12:34:25,620 - INFO - [HINDPETRO.NS] Inserted 374 rows (duplicates ignored)
+2026-12-28 12:34:25,620 - INFO - Inserted 374 rows for HINDPETRO.NS
+2026-12-28 12:34:25,817 - INFO - [ICICIBANK.NS] Inserted 375 rows (duplicates ignored)
+2026-12-28 12:34:25,817 - INFO - Inserted 375 rows for ICICIBANK.NS
+2026-12-28 12:34:25,830 - INFO - Cycle complete. README updated.
